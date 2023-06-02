@@ -1,1 +1,1 @@
-[Compiler](https://wiki.python.org/moin/WindowsCompilers)
+[Compiler](https://wiki.python.org/moin/WindowsCompilers) -- solution for `"Unable to find vcvarsall.bat"`
